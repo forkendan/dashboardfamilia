@@ -1,0 +1,6 @@
+{
+  "name": "Pulso Comercial",
+  "description": "Dashboard de Inteligencia de Mercado para gestión de lealtad, inventario, fiado, punto de venta y pago a proveedores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
