@@ -1,4 +1,3 @@
-import React, { useEffect, useState } from 'react';
 import {
   Award,
   BarChart3,
@@ -11,6 +10,18 @@ import {
   Truck,
   X,
 } from 'lucide-react';
+import React, { useEffect, useState } from 'react';
+import { FiadoView } from './components/FiadoView';
+import { InventoryView } from './components/InventoryView';
+import { LoyaltyView } from './components/LoyaltyView';
+import { OverviewView } from './components/OverviewView';
+import { PosView } from './components/PosView';
+import { SampleEntryModal } from './components/SampleEntryModal';
+import { SuppliersView } from './components/SuppliersView';
+import {
+  INITIAL_MARKET_DATA,
+  LOYALTY_TARGET_PRODUCTS,
+} from './data/sampleData';
 import {
   FiadoPaymentMethod,
   FiadoSchedule,
@@ -21,17 +32,6 @@ import {
   SupplierPaymentMethod,
   SupplierPaymentStatus,
 } from './types/market';
-import {
-  INITIAL_MARKET_DATA,
-  LOYALTY_TARGET_PRODUCTS,
-} from './data/sampleData';
-import { OverviewView } from './components/OverviewView';
-import { LoyaltyView } from './components/LoyaltyView';
-import { InventoryView } from './components/InventoryView';
-import { FiadoView } from './components/FiadoView';
-import { PosView } from './components/PosView';
-import { SuppliersView } from './components/SuppliersView';
-import { SampleEntryModal } from './components/SampleEntryModal';
 
 const STORAGE_KEY = 'pulso_comercial_market_v1';
 
@@ -527,7 +527,7 @@ export default function App() {
           <div className="h-16 px-5 flex items-center justify-between border-b border-slate-200">
             <span className="flex items-center shrink-0">
               <img
-                src="/assets/aistudio/logo_2bfc0e3a.png"
+                src={`${import.meta.env.BASE_URL}assets/aistudio/logo_2bfc0e3a.png`}
                 alt="T-CONECTA"
                 className="h-6 w-auto object-contain invert"
               />
